@@ -1,0 +1,2 @@
+# GitUptimehub wiki
+
